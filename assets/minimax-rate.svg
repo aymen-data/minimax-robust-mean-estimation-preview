@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="108" viewBox="0 0 640 108" role="img" aria-labelledby="title description">
+  <title id="title">Minimax risk rate</title>
+  <desc id="description">Minimum of R squared and the sum of trace of V divided by N minus 2k and lambda max of V times epsilon squared times log of e divided by 1 minus 2 epsilon.</desc>
+  <rect x="1" y="1" width="638" height="106" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+  <g fill="#192334" font-family="Cambria Math, STIX Two Math, DejaVu Serif, Times New Roman, serif" font-size="29">
+    <text x="20" y="63">min</text>
+    <text x="96" y="63" font-style="italic">R<tspan font-size="18" baseline-shift="super" font-style="normal">2</tspan>,</text>
+    <text x="201" y="37" text-anchor="middle" font-size="24">tr(<tspan font-style="italic">V</tspan>)</text>
+    <text x="201" y="83" text-anchor="middle" font-size="24"><tspan font-style="italic">N</tspan> − 2<tspan font-style="italic">k</tspan></text>
+    <text x="256" y="63">+</text>
+    <text x="286" y="63" font-style="italic">λ<tspan font-size="17" baseline-shift="sub" font-style="normal">max</tspan><tspan font-style="normal">(</tspan>V<tspan font-style="normal">)</tspan></text>
+    <text x="396" y="63" font-style="italic">ε<tspan font-size="18" baseline-shift="super" font-style="normal">2</tspan></text>
+    <text x="429" y="63">log</text>
+    <text x="531" y="37" font-size="24" font-style="italic" text-anchor="middle">e</text>
+    <text x="531" y="83" font-size="24" text-anchor="middle">1 − 2<tspan font-style="italic">ε</tspan></text>
+    <text x="607" y="63">.</text>
+  </g>
+  <g fill="none" stroke="#192334" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M88 18 C78 18 76 25 76 36 L76 42 C76 50 72 54 68 54 C72 54 76 58 76 66 L76 72 C76 83 78 90 88 90"/>
+    <path d="M585 18 C595 18 597 25 597 36 L597 42 C597 50 601 54 605 54 C601 54 597 58 597 66 L597 72 C597 83 595 90 585 90"/>
+    <path d="M152 53 H250 M480 53 H582"/>
+  </g>
+</svg>
