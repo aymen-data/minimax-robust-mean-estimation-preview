@@ -2,17 +2,22 @@
   <title id="title">Minimax risk rate</title>
   <desc id="description">Minimum of R squared and the sum of trace of V divided by N minus 2k and lambda max of V times epsilon squared times log of e divided by 1 minus 2 epsilon.</desc>
   <rect x="1" y="1" width="638" height="106" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-  <g fill="#192334" font-family="Cambria Math, STIX Two Math, DejaVu Serif, Times New Roman, serif" font-size="29">
-    <text x="20" y="63">min</text>
-    <text x="96" y="63" font-style="italic">R<tspan font-size="18" baseline-shift="super" font-style="normal">2</tspan>,</text>
-    <text x="201" y="37" text-anchor="middle" font-size="24">tr(<tspan font-style="italic">V</tspan>)</text>
-    <text x="201" y="83" text-anchor="middle" font-size="24"><tspan font-style="italic">N</tspan> − 2<tspan font-style="italic">k</tspan></text>
+  <g fill="#192334" font-family="DejaVu Serif, Cambria Math, Times New Roman, serif" font-size="29">
+    <text x="13" y="63" font-size="26">min</text>
+    <text x="96" y="63" font-style="italic">R</text>
+    <text x="119" y="45" font-size="17">2</text>
+    <text x="132" y="63">,</text>
+    <text x="201" y="37" text-anchor="middle" font-size="24">tr(V)</text>
+    <text x="201" y="83" text-anchor="middle" font-size="24" font-style="italic">N − 2k</text>
     <text x="256" y="63">+</text>
-    <text x="286" y="63" font-style="italic">λ<tspan font-size="17" baseline-shift="sub" font-style="normal">max</tspan><tspan font-style="normal">(</tspan>V<tspan font-style="normal">)</tspan></text>
-    <text x="396" y="63" font-style="italic">ε<tspan font-size="18" baseline-shift="super" font-style="normal">2</tspan></text>
-    <text x="429" y="63">log</text>
+    <text x="286" y="63" font-style="italic">λ</text>
+    <text x="304" y="71" font-size="16">max</text>
+    <text x="341" y="63">(V)</text>
+    <text x="393" y="63" font-style="italic">ε</text>
+    <text x="410" y="45" font-size="17">2</text>
+    <text x="427" y="63" font-size="27">log</text>
     <text x="531" y="37" font-size="24" font-style="italic" text-anchor="middle">e</text>
-    <text x="531" y="83" font-size="24" text-anchor="middle">1 − 2<tspan font-style="italic">ε</tspan></text>
+    <text x="531" y="83" font-size="24" text-anchor="middle">1 − 2ε</text>
     <text x="607" y="63">.</text>
   </g>
   <g fill="none" stroke="#192334" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
